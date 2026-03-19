@@ -1,0 +1,7 @@
+O QUE EU FIZ:
+
+base do tetris(x)
+coletar o poder(x)
+personagens e o tipo de poderes de cada( )
+pontos( )
+nivel( )

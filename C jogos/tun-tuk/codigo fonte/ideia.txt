@@ -1,0 +1,27 @@
+        ===tun-tuk - ideia===
+
+um jogo de navinha onde tem que destruir alvos e quando concluí a missão
+tem que voltar a base.
+
+        ===o que fazer?===
+player: completo
+    movimento 4/8 direções(X),
+    ataque(X),
+    colisão(X),
+    dano(X),
+    morte(X),
+
+inimigos: completo
+    entre 2 a 4 entidades(X),
+    movimento igual do player(X),
+    colisão(X),
+    dano(X),
+    morte(X),
+
+base: não fiz
+    colisão(X),
+    dano(X),
+
+cenario: completo
+    estrelas(X),
+    base(X),

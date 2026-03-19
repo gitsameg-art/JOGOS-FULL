@@ -1,0 +1,23 @@
+			  [**SOBRE**]
+
+	Por volta de 29 de setembro de 2025, criei esse
+projeto pra voltar a programar em c, porque eu estava muito
+tempo só programando em python, por de dois projetos que eu 
+estava criando antes. esse projeto de jogo de navinha bem
+simples, foi criado usando a biblioteca Allegro5 (versão 5.2.10)
+c/c++.
+			[**CRIAÇÃO**]
+	A duração do projeto demorou mais ou menos um mês de 
+produção. Fiz primeiro a programação e os prototipos da ideia
+que eu queria fazer. Fui refinando de pouco a pouco, porque não usava 
+tanto a biblioteca, já tinha pegado antes pra programa usando-a, mas
+não levavá muito a sério os projetos que eu fazia.
+	criei as artes mesmo que sejam poucas e simples, cenario fiz 
+em codigo mesmo.
+	Música támbem, feitas bem rapidinho pra colocar no jogo pra não
+ficar sem som. Uma pro menu, uma pro resto do jogo e uma quando você perde
+o jogo. Efeitos sonoros como mover (que não usei no jogo), disparos e dano.
+	E as músicas e efeitos sonoros fiz tudo no FL Studio Mobile, porque
+tenho mais experiência usando o aplicativo e o de pc é meio complicado.
+
+Foi isso sobre esse projeto. 

@@ -1,0 +1,25 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "*.embeddedhtml": "html",
+        "allegro_font.h": "c",
+        "window.h": "c",
+        "stdio.h": "c",
+        "allegro_primitives.h": "c",
+        "allegro_color.h": "c",
+        "allegro.h": "c",
+        "allegro_ttf.h": "c",
+        "entidade.h": "c",
+        "stdlib.h": "c",
+        "forma.h": "c",
+        "math.h": "c",
+        "interface.h": "c",
+        "color.h": "c",
+        "allegro_image.h": "c",
+        "allegro_audio.h": "c",
+        "allegro_acodec.h": "c",
+        "cenario.h": "c",
+        "img.h": "c",
+        "som.h": "c"
+    }
+}
